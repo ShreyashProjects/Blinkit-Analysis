@@ -1,4 +1,6 @@
-#Blinkit Sales Performance Analysis Dashboard
+Blinkit Sales Performance Analysis Dashboard
+
+
 Project Overview
 This project provides a comprehensive analysis of Blinkit's sales performance, customer satisfaction, and inventory distribution. By utilizing various data visualization techniques, the dashboard uncovers key insights into sales trends, outlet performance, and product popularity to assist in data-driven decision-making.
 
