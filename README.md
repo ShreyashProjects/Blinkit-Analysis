@@ -23,8 +23,7 @@ Product Performance: Analyzes sales based on Fat Content (Low Fat vs. Regular) a
 Inventory & Logistics: Compares performance across different outlet types (Supermarket Type 1, Type 2, Type 3, and Grocery Stores).
 
 Tech Stack
-Tool: Power BI / Tableau (specify which one you used)
-
+Tool: Power BI 
 Data Cleaning: Excel / Power Query
 
 Techniques: Data Modeling, DAX (Data Analysis Expressions), Data Visualization, Trend Analysis.
